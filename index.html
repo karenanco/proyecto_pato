@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPA Estudio | Arquitectura</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Animación personalizada para el parpadeo */
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+        .animate-pulse-soft {
+            animation: pulse-soft 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+</head>
+<body class="bg-white font-sans">
+
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-xl font-bold tracking-tighter text-gray-900">SPA ESTUDIO</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium">SPA ESTUDIO</a>
+                        <a href="#portafolio" class="text-gray-600 hover:text-black px-3 py-2 text-sm font-medium">PORTAFOLIO</a>
+                        <a href="#contacto" class="border border-black px-5 py-2 text-sm font-medium hover:bg-black hover:text-white transition-all">CONTACTO</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28 pb-12 px-4 md:px-8">
+        <div class="relative max-w-6xl mx-auto h-[60vh] md:h-[75vh] overflow-hidden rounded-[2rem] shadow-2xl bg-gray-100">
+            
+            <video 
+                autoplay 
+                muted 
+                loop 
+                playsinline 
+                class="absolute inset-0 w-full h-full object-cover z-10">
+                <source src="assets/img/tu-video.mp4" type="video/mp4">
+            </video>
+
+            <div class="absolute inset-0 bg-black/10 z-20"></div>
+
+            <div class="relative z-30 h-full flex flex-col items-center justify-center text-center p-6">
+                
+                <img src="assets/img/logo-spa.png" alt="SPA Estudio" class="w-40 md:w-56 mb-8 drop-shadow-xl">
+
+                <div class="animate-pulse-soft">
+                    <div class="bg-[#FFD700] py-4 px-8 rounded-lg 
+                                ring-[12px] ring-[#FFD700] 
+                                shadow-[0_0_30px_rgba(255,215,0,0.4)] 
+                                transform -rotate-1">
+                        <h2 class="text-black font-black text-base md:text-2xl uppercase tracking-tighter leading-tight">
+                            Diseño de arquitectura y especialidades <br> 
+                            de proyectos públicos y privados
+                        </h2>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
